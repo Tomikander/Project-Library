@@ -1,46 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <title>My Library</title>
     <link rel="stylesheet" href="style.css" />
+
     <style>
-        .book {
-            border: 1px solid #ccc;
-            border-radius: 8px;
-            padding: 1em;
-            margin: 1em 0;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-            background-color: #f9f9f9;
-        }
-        .book button {
-            margin-right: 0.5em;
-        }
+      .book {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 1em;
+        margin: 1em 0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        background-color: #f9f9f9;
+      }
+
+      .book button {
+        margin-right: 0.5em;
+      }
     </style>
-</head>
-<body>
+  </head>
+
+  <body>
     <h1>My Book Library</h1>
 
     <button id="new-book-btn">New Book</button>
 
     <dialog id="book-dialog">
-        <form id="book-form">
-            <input type="text" id="title" placeholder="Title" required />
-            <input type="text" id="author" placeholder="Author" required />
-            <input type="number" id="pages" placeholder="Pages" required />
-            <label>
-                <input type="checkbox" id="isRead" />
-                Read
-            </label>
-            <div style="margin-top: 1em;">
-                <button type="submit">Add</button>
-                <button type="button" id="cancel-btn">Cancel</button>
-            </div>
-        </form>
+      <form id="book-form">
+        <input type="text" id="title" placeholder="Title" required />
+        <input type="text" id="author" placeholder="Author" required />
+        <input type="number" id="pages" placeholder="Pages" required />
+
+        <label>
+          <input type="checkbox" id="isRead" />
+          Read
+        </label>
+
+        <div style="margin-top: 1em;">
+          <button type="submit">Add</button>
+          <button type="button" id="cancel-btn">Cancel</button>
+        </div>
+      </form>
     </dialog>
 
     <div id="library"></div>
 
     <script src="javascript.js"></script>
-</body>
+  </body>
 </html>
