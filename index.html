@@ -2,9 +2,25 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>My Library</title>
+    <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
+	<h1>My Book Library</h1>
+ 
+	<form id="book-form">
+		<input type="text" id="title" placeholder="Title" required />
+		<input type="text" id="ahthor" placeholder="Ahthor" required />
+		<input type="number" id="pages" placeholder="Pages" required />
+		<label>
+			<input type="checkbox" id="isRead" />
+			Read
+		</label>
+		<button type="submit">Add Book</button>
+	</form>
 
+	<div id="library"></div>
+
+	<script src="javascript.js"></script>
 </body>
 </html>
